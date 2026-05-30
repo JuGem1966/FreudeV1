@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quelle der Freude · Begleitseite zu den Einkehrtagen 2026</title>
+<meta name="description" content="Eine Begleitseite zu den Einkehrtagen 2026 – Aufbrechen zur Quelle der Freude. Für Männer im dritten Lebensabschnitt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   QUELLE DER FREUDE – Begleitseite zu den Einkehrtagen 2026
+   ============================================================ */
+
+:root {
+  --bg: #fbf6ec;
+  --bg-warm: #f3ead7;
+  --bg-soft: #f8f1e1;
+  --paper: #fffaf0;
+  --ink: #2a221b;
+  --ink-soft: #5a4a3a;
+  --ink-mute: #8a7560;
+  --accent: #8b2a1f;       /* tiefes Bordeauxrot */
+  --accent-2: #b8862a;     /* warmes Gold */
+  --accent-soft: #d4a84a;
+  --leaf: #5a7544;         /* Olivengruen */
+  --sky: #4a6a7d;          /* gedaempftes Himmelblau */
+  --line: #d8c8a8;
+  --shadow: 0 8px 32px rgba(90, 60, 20, 0.10);
+  --shadow-deep: 0 20px 60px rgba(60, 40, 10, 0.18);
+  --radius: 14px;
+  --radius-lg: 22px;
+  --max: 1180px;
+  --serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --display: 'Cormorant Garamond', 'Lora', Georgia, serif;
+  --caps: 'Cinzel', 'Cormorant Garamond', serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+body {
+  font-family: var(--serif);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+  font-size: 17px;
+  background-image:
+    radial-gradient(ellipse at top, rgba(212,168,74,0.10), transparent 60%),
+    radial-gradient(ellipse at bottom right, rgba(139,42,31,0.06), transparent 50%);
+  min-height: 100vh;
+}
+
+/* ====== NAVIGATION ====== */
+.topnav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(251, 246, 236, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+.topnav-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand {
+  font-family: var(--caps);
+  font-size: 18px;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-block;
+}
+.navlinks {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+.navlinks a {
+  font-family: var(--display);
+  font-size: 16px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+.navlinks a:hover {
+  background: var(--bg-warm);
+  color: var(--accent);
+}
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-family: var(--display);
+  font-size: 16px;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+@media (max-width: 880px) {
+  .navlinks { display: none; flex-direction: column; width: 100%; background: var(--paper); padding: 12px; border-radius: 12px; margin-top: 12px; }
+  .navlinks.open { display: flex; }
+  .nav-toggle { display: inline-block; }
+  .topnav-inner { flex-wrap: wrap; }
+}
+
+/* ====== HERO ====== */
+.hero {
+  position: relative;
+  padding: 90px 24px 100px;
+  text-align: center;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  width: 600px;
+  height: 600px;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(212,168,74,0.20) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-inner { max-width: 860px; margin: 0 auto; position: relative; z-index: 1; }
+.hero-eyebrow {
+  font-family: var(--caps);
+  letter-spacing: 0.32em;
+  color: var(--accent);
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.hero h1 {
+  font-family: var(--display);
+  font-size: clamp(38px, 6vw, 68px);
+  font-weight: 500;
+  line-height: 1.08;
+  color: var(--ink);
+  margin-bottom: 18px;
+  letter-spacing: -0.01em;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--accent);
+  font-weight: 500;
+}
+.hero-sub {
+  font-family: var(--display);
+  font-size: clamp(20px, 2.6vw, 26px);
+  color: var(--ink-soft);
+  font-style: italic;
+  margin-bottom: 36px;
+  font-weight: 400;
+}
+.hero-verse {
+  display: inline-block;
+  padding: 22px 36px;
+  background: var(--paper);
+  border-top: 2px solid var(--accent-2);
+  border-bottom: 2px solid var(--accent-2);
+  font-family: var(--display);
+  font-size: clamp(18px, 2.2vw, 22px);
+  font-style: italic;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+.hero-verse small {
+  display: block;
+  font-family: var(--caps);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin-top: 10px;
+  font-style: normal;
+}
+.hero-cta {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 100px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
+.btn-primary:hover { background: #6e1f17; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(139,42,31,0.25); }
+.btn-secondary {
+  background: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.btn-secondary:hover { background: var(--accent); color: var(--paper); }
+
+/* ====== TAGES-IMPULS ====== */
+.daily-card {
+  max-width: 760px;
+  margin: -40px auto 80px;
+  padding: 40px 44px;
+  background: linear-gradient(135deg, var(--paper) 0%, var(--bg-soft) 100%);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-deep);
+  position: relative;
+  z-index: 2;
+  border: 1px solid var(--line);
+}
+.daily-card::before {
+  content: "✦";
+  position: absolute;
+  top: 18px;
+  right: 26px;
+  color: var(--accent-2);
+  font-size: 20px;
+}
+.daily-label {
+  font-family: var(--caps);
+  letter-spacing: 0.25em;
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.daily-date {
+  font-family: var(--display);
+  color: var(--ink-mute);
+  font-size: 15px;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+.daily-quote {
+  font-family: var(--display);
+  font-size: clamp(20px, 2.6vw, 26px);
+  font-style: italic;
+  color: var(--ink);
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+.daily-source {
+  font-family: var(--caps);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+.daily-thought {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.daily-refresh {
+  margin-top: 18px;
+  font-family: var(--display);
+  font-style: italic;
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ====== SECTION ====== */
+section {
+  padding: 80px 24px;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+.section-head {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.section-num {
+  font-family: var(--caps);
+  letter-spacing: 0.3em;
+  color: var(--accent-2);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.section-head h2 {
+  font-family: var(--display);
+  font-size: clamp(32px, 4.5vw, 48px);
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+.section-head .lead {
+  font-family: var(--display);
+  font-size: 20px;
+  font-style: italic;
+  color: var(--ink-soft);
+  max-width: 640px;
+  margin: 0 auto;
+}
+.divider-ornament {
+  text-align: center;
+  margin: 30px auto;
+  color: var(--accent-2);
+  font-size: 22px;
+  letter-spacing: 1em;
+}
+
+/* ====== APFELBAUM-MEDITATION ====== */
+.apfelbaum {
+  background: linear-gradient(180deg, var(--bg-soft) 0%, var(--paper) 100%);
+  border-radius: var(--radius-lg);
+  padding: 70px 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+.apfelbaum-image {
+  text-align: center;
+}
+.apfelbaum-svg {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+.apfelbaum-text h3 {
+  font-family: var(--display);
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+.apfelbaum-text p {
+  margin-bottom: 16px;
+  color: var(--ink-soft);
+}
+.apfelbaum-text p strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+@media (max-width: 768px) {
+  .apfelbaum { grid-template-columns: 1fr; padding: 40px 26px; gap: 30px; }
+}
+
+/* ====== QUELLEN-GRID ====== */
+.quellen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  margin-bottom: 40px;
+}
+.quelle-card {
+  background: var(--paper);
+  padding: 38px 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--accent-2);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+}
+.quelle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-deep);
+}
+.quelle-card.expanded {
+  grid-column: 1 / -1;
+  cursor: default;
+}
+.quelle-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 18px;
+  color: var(--accent);
+}
+.quelle-card h3 {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+.quelle-card .short {
+  color: var(--ink-soft);
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+.quelle-card .verse {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 15px;
+  color: var(--accent);
+  padding: 12px 16px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 6px;
+}
+.quelle-detail {
+  display: none;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--line);
+  color: var(--ink-soft);
+}
+.quelle-card.expanded .quelle-detail { display: block; }
+.quelle-detail p { margin-bottom: 14px; }
+.quelle-detail h4 {
+  font-family: var(--display);
+  color: var(--accent);
+  font-size: 20px;
+  margin: 18px 0 10px;
+}
+.quelle-detail ul { margin-left: 24px; margin-bottom: 14px; }
+.quelle-detail li { margin-bottom: 6px; }
+
+/* ====== SCHATTEN / LICHT ====== */
+.schatten-section {
+  background: linear-gradient(180deg, #2a221b 0%, #3a2d22 100%);
+  color: var(--bg);
+  padding: 80px 24px;
+}
+.schatten-section .section-head h2 { color: var(--bg); }
+.schatten-section .section-head .lead { color: rgba(251,246,236,0.75); }
+.schatten-section .section-num { color: var(--accent-soft); }
+.schatten-grid {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.schatten-card {
+  background: rgba(255,250,240,0.06);
+  border: 1px solid rgba(212,168,74,0.25);
+  padding: 30px 26px;
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+}
+.schatten-card:hover {
+  background: rgba(255,250,240,0.10);
+  border-color: rgba(212,168,74,0.5);
+}
+.schatten-card .schatten-name {
+  font-family: var(--display);
+  font-size: 22px;
+  color: var(--accent-soft);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.schatten-card .schatten-desc {
+  color: rgba(251,246,236,0.85);
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+.schatten-card .schatten-light {
+  padding-top: 16px;
+  border-top: 1px solid rgba(212,168,74,0.25);
+}
+.schatten-card .schatten-light strong {
+  font-family: var(--display);
+  font-style: italic;
+  color: #f5d27a;
+  font-weight: 500;
+  font-size: 17px;
+}
+.schatten-card .schatten-light p {
+  color: rgba(251,246,236,0.75);
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+/* ====== CHRISTUS-SECTION ====== */
+.christus-bg {
+  background:
+    linear-gradient(135deg, rgba(139,42,31,0.04) 0%, rgba(212,168,74,0.06) 100%),
+    var(--bg);
+  border-radius: 0;
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+.christus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+.christus-ort {
+  background: var(--paper);
+  padding: 32px 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--accent);
+  transition: all 0.3s ease;
+}
+.christus-ort:hover { transform: translateY(-4px); box-shadow: var(--shadow-deep); }
+.christus-ort h3 {
+  font-family: var(--display);
+  font-size: 24px;
+  color: var(--accent);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.christus-ort p { color: var(--ink-soft); font-size: 15px; }
+
+/* ====== ALTER-SECTION ====== */
+.alter-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+.alter-col h3 {
+  font-family: var(--display);
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.alter-col.dark h3 { color: var(--ink-soft); }
+.alter-col.light h3 { color: var(--accent); }
+.alter-col ul {
+  list-style: none;
+  padding: 0;
+}
+.alter-col li {
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.alter-col.dark li {
+  background: rgba(90,74,58,0.08);
+  color: var(--ink-soft);
+  border-left: 3px solid var(--ink-mute);
+}
+.alter-col.light li {
+  background: var(--bg-soft);
+  color: var(--ink);
+  border-left: 3px solid var(--accent-2);
+}
+@media (max-width: 768px) { .alter-grid { grid-template-columns: 1fr; gap: 30px; } }
+
+/* ====== FREUDE-APOTHEKE ====== */
+.apotheke {
+  background: linear-gradient(135deg, #f5e9d0 0%, #f8f1e1 100%);
+  border-radius: var(--radius-lg);
+  padding: 60px 50px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+.apotheke h3 {
+  font-family: var(--display);
+  font-size: 32px;
+  color: var(--accent);
+  margin-bottom: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+.apotheke .sub {
+  text-align: center;
+  font-style: italic;
+  color: var(--ink-soft);
+  margin-bottom: 40px;
+}
+.apotheke-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+.apotheke-tab {
+  padding: 10px 22px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-family: var(--display);
+  font-size: 16px;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.apotheke-tab.active {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: var(--accent);
+}
+.apotheke-content {
+  background: var(--paper);
+  padding: 36px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  min-height: 280px;
+}
+.apotheke-panel { display: none; }
+.apotheke-panel.active { display: block; animation: fadeIn 0.4s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.apotheke-panel h4 {
+  font-family: var(--display);
+  color: var(--accent);
+  font-size: 24px;
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.apotheke-panel p { color: var(--ink-soft); margin-bottom: 14px; }
+.apotheke-panel ol { margin-left: 24px; }
+.apotheke-panel ol li { margin-bottom: 10px; color: var(--ink); }
+.apotheke-panel .panel-verse {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 6px;
+  font-family: var(--display);
+  font-style: italic;
+  color: var(--ink);
+}
+
+/* ====== PSYCHOLOGIE-CARDS ====== */
+.psych-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 26px;
+}
+.psych-card {
+  background: var(--paper);
+  padding: 36px 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--sky);
+  transition: all 0.3s ease;
+}
+.psych-card:hover { transform: translateY(-4px); }
+.psych-card .who {
+  font-family: var(--caps);
+  letter-spacing: 0.15em;
+  font-size: 11px;
+  color: var(--sky);
+  margin-bottom: 8px;
+}
+.psych-card h3 {
+  font-family: var(--display);
+  font-size: 22px;
+  color: var(--ink);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+.psych-card p { color: var(--ink-soft); font-size: 15px; margin-bottom: 12px; }
+.psych-card .bridge {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+/* ====== DANKBARKEITS-UEBUNG ====== */
+.dankbar {
+  background: var(--paper);
+  border-radius: var(--radius-lg);
+  padding: 50px 44px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+.dankbar h3 {
+  font-family: var(--display);
+  font-size: 30px;
+  color: var(--accent);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.dankbar .sub {
+  font-style: italic;
+  color: var(--ink-soft);
+  margin-bottom: 30px;
+}
+.dankbar-inputs {
+  display: grid;
+  gap: 14px;
+}
+.dankbar-input {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.dankbar-input .num {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--display);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.dankbar-input input {
+  flex: 1;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: var(--serif);
+  font-size: 16px;
+  background: var(--bg-soft);
+  color: var(--ink);
+}
+.dankbar-input input:focus {
+  outline: none;
+  border-color: var(--accent-2);
+  background: var(--paper);
+}
+.dankbar-actions {
+  margin-top: 22px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.dankbar-actions button {
+  padding: 10px 22px;
+  font-family: var(--display);
+  font-size: 15px;
+  border-radius: 100px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.dankbar-actions button.primary { background: var(--accent); color: var(--paper); }
+.dankbar-actions button:hover { background: var(--accent); color: var(--paper); }
+
+/* ====== BREVIER ====== */
+.brevier {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+.brevier-zeit {
+  background: var(--paper);
+  padding: 32px 26px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+  border-bottom: 3px solid var(--accent-2);
+}
+.brevier-zeit .symbol {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+.brevier-zeit h4 {
+  font-family: var(--display);
+  font-size: 22px;
+  color: var(--accent);
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.brevier-zeit .duration {
+  font-family: var(--caps);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--ink-mute);
+  margin-bottom: 16px;
+}
+.brevier-zeit ol { text-align: left; margin-left: 18px; color: var(--ink-soft); font-size: 15px; }
+.brevier-zeit ol li { margin-bottom: 8px; }
+@media (max-width: 768px) { .brevier { grid-template-columns: 1fr; } }
+
+/* ====== BIBELSTELLEN ====== */
+.bibel-stellen {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+.bibel-search {
+  max-width: 480px;
+  margin: 0 auto 40px;
+  position: relative;
+}
+.bibel-search input {
+  width: 100%;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-family: var(--serif);
+  font-size: 16px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.bibel-search input:focus { outline: none; border-color: var(--accent); }
+.bibel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+.bibel-item {
+  background: var(--paper);
+  padding: 24px 26px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-left: 3px solid var(--accent-2);
+  transition: all 0.25s ease;
+}
+.bibel-item:hover { box-shadow: var(--shadow-deep); transform: translateY(-2px); }
+.bibel-item .stelle {
+  font-family: var(--caps);
+  letter-spacing: 0.15em;
+  font-size: 12px;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.bibel-item .text {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+/* ====== ABSCHLUSS ====== */
+.abschluss {
+  text-align: center;
+  padding: 100px 24px;
+  background: linear-gradient(180deg, var(--bg) 0%, var(--paper) 100%);
+}
+.abschluss h2 {
+  font-family: var(--display);
+  font-size: clamp(32px, 4.5vw, 46px);
+  color: var(--accent);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+.abschluss .segen {
+  font-family: var(--display);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--ink-soft);
+  max-width: 620px;
+  margin: 0 auto 30px;
+  line-height: 1.5;
+}
+.abschluss .signature {
+  font-family: var(--caps);
+  letter-spacing: 0.25em;
+  font-size: 13px;
+  color: var(--accent);
+  margin-top: 40px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #2a221b;
+  color: rgba(251,246,236,0.7);
+  padding: 50px 24px 30px;
+  text-align: center;
+  font-size: 14px;
+}
+footer p { margin-bottom: 10px; }
+footer .verse {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 18px;
+  color: var(--accent-soft);
+  margin-bottom: 20px;
+}
+
+/* ====== BACK TO TOP ====== */
+.totop {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 48px;
+  height: 48px;
+  background: var(--accent);
+  color: var(--paper);
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  box-shadow: var(--shadow-deep);
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.totop.visible { opacity: 1; }
+.totop:hover { background: #6e1f17; transform: translateY(-3px); }
+
+/* ====== HILFEN ====== */
+.center { text-align: center; }
+.mt-3 { margin-top: 24px; }
+.flex-wrap { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+@media (max-width: 600px) {
+  .hero { padding: 60px 20px 80px; }
+  section { padding: 60px 20px; }
+  .apfelbaum, .apotheke, .dankbar { padding: 36px 24px; }
+  .daily-card { padding: 30px 26px; margin: -20px 16px 60px; }
+}
+</style>
+</head>
+<body>
+
+<!-- =================== NAVIGATION =================== -->
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="#oben" class="brand">
+      <svg class="brand-icon" viewBox="0 0 32 32" fill="none">
+        <path d="M16 4 C 12 10, 8 14, 8 19 C 8 24, 11 28, 16 28 C 21 28, 24 24, 24 19 C 24 14, 20 10, 16 4 Z" fill="#8b2a1f" opacity="0.85"/>
+        <circle cx="16" cy="20" r="3" fill="#d4a84a"/>
+      </svg>
+      QUELLE DER FREUDE
+    </a>
+    <button class="nav-toggle" id="navToggle">Menü</button>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#einstimmung">Einstimmung</a></li>
+      <li><a href="#quellen">Vier Quellen</a></li>
+      <li><a href="#schatten">Schatten &amp; Licht</a></li>
+      <li><a href="#christus">Christus</a></li>
+      <li><a href="#alter">Das Alter</a></li>
+      <li><a href="#apotheke">Apotheke</a></li>
+      <li><a href="#psychologie">Psychologie</a></li>
+      <li><a href="#brevier">Brevier</a></li>
+      <li><a href="#bibel">Bibel</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- =================== HERO =================== -->
+<header class="hero" id="oben">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Einkehrtage 2026 · Begleitseite</div>
+    <h1>Aufbrechen zur <em>Quelle</em><br>der Freude</h1>
+    <p class="hero-sub">Eine Erinnerung, ein Wegbegleiter, ein leiser Brunnen — für die Tage nach den Einkehrtagen.</p>
+    <div class="hero-verse">
+      „Vor deinem Angesicht ist Freude in Fülle."
+      <small>Psalm 16, 11</small>
+    </div>
+    <div class="hero-cta">
+      <a href="#tages-impuls" class="btn btn-primary">Impuls für heute</a>
+      <a href="#apotheke" class="btn btn-secondary">Apotheke der Freude</a>
+    </div>
+  </div>
+</header>
+
+<!-- =================== TAGES-IMPULS =================== -->
+<div class="daily-card" id="tages-impuls">
+  <div class="daily-label">Impuls für heute</div>
+  <div class="daily-date" id="dailyDate"></div>
+  <div class="daily-quote" id="dailyQuote">„Dies habe ich euch gesagt, damit meine Freude in euch ist und damit eure Freude vollkommen wird."</div>
+  <div class="daily-source" id="dailySource">Johannes 15, 11</div>
+  <div class="daily-thought" id="dailyThought">Es ist seine Freude. Nicht etwas, was wir produzieren müssen. Etwas, was er in uns hineinlegen will. Bleibe heute kurz still und frage: Wo darf seine Freude heute in mir lebendig werden?</div>
+  <button class="daily-refresh" onclick="newDailyImpuls()">Neuen Impuls ziehen</button>
+</div>
+
+<!-- =================== EINSTIMMUNG · APFELBAUM =================== -->
+<section id="einstimmung">
+  <div class="section-head">
+    <div class="section-num">EINSTIMMUNG</div>
+    <h2>Vom alten Apfelbaum</h2>
+    <p class="lead">Ein Bild, das uns durch alle Tage trägt.</p>
+  </div>
+
+  <div class="apfelbaum">
+    <div class="apfelbaum-image">
+      <svg class="apfelbaum-svg" viewBox="0 0 240 260" xmlns="http://www.w3.org/2000/svg">
+        <!-- Boden -->
+        <ellipse cx="120" cy="245" rx="100" ry="8" fill="#5a7544" opacity="0.25"/>
+        <!-- Stamm -->
+        <path d="M115 245 Q 110 200, 108 160 Q 105 130, 100 110 L 105 105 Q 112 130, 118 160 Q 122 200, 125 245 Z" fill="#6b4a2b"/>
+        <!-- Knorrige Aeste -->
+        <path d="M108 150 Q 80 135, 60 120 Q 55 116, 58 112 Q 75 122, 102 145 Z" fill="#6b4a2b"/>
+        <path d="M118 140 Q 150 125, 175 115 Q 180 112, 178 108 Q 155 118, 125 138 Z" fill="#6b4a2b"/>
+        <path d="M115 120 Q 105 95, 90 75 Q 85 70, 92 68 Q 108 88, 122 118 Z" fill="#6b4a2b"/>
+        <path d="M120 115 Q 135 90, 155 70 Q 162 68, 160 75 Q 145 92, 125 118 Z" fill="#6b4a2b"/>
+        <!-- Blattkrone -->
+        <ellipse cx="70" cy="105" rx="30" ry="25" fill="#5a7544" opacity="0.9"/>
+        <ellipse cx="165" cy="100" rx="35" ry="28" fill="#6a8550" opacity="0.9"/>
+        <ellipse cx="110" cy="75" rx="38" ry="30" fill="#5a7544" opacity="0.92"/>
+        <ellipse cx="145" cy="80" rx="32" ry="26" fill="#688550" opacity="0.88"/>
+        <ellipse cx="90" cy="95" rx="25" ry="22" fill="#6a8550" opacity="0.85"/>
+        <!-- Aepfel -->
+        <circle cx="75" cy="100" r="6" fill="#c14a36"/>
+        <circle cx="76" cy="98" r="2" fill="#e88774" opacity="0.6"/>
+        <circle cx="155" cy="92" r="6" fill="#c14a36"/>
+        <circle cx="156" cy="90" r="2" fill="#e88774" opacity="0.6"/>
+        <circle cx="115" cy="68" r="6" fill="#d65a3e"/>
+        <circle cx="116" cy="66" r="2" fill="#f0a090" opacity="0.6"/>
+        <circle cx="140" cy="105" r="5" fill="#c14a36"/>
+        <circle cx="100" cy="115" r="5" fill="#d65a3e"/>
+        <circle cx="170" cy="115" r="5" fill="#c14a36"/>
+        <circle cx="130" cy="90" r="5" fill="#d65a3e"/>
+        <!-- Sonne -->
+        <circle cx="195" cy="40" r="18" fill="#d4a84a" opacity="0.7"/>
+        <circle cx="195" cy="40" r="12" fill="#f0c068" opacity="0.9"/>
+      </svg>
+    </div>
+    <div class="apfelbaum-text">
+      <h3>Eine Bildmeditation</h3>
+      <p>Stell dir einen alten Apfelbaum vor. Vielleicht einen aus deinem Garten oder aus deiner Kindheit.</p>
+      <p>Seine Rinde ist knorrig. Manche Äste sind dürr geworden. Der Stamm trägt die Spuren vieler Jahre — Sturm, Frost, Trockenheit.</p>
+      <p><strong>Und doch:</strong> Im Frühling blüht er. Im Herbst trägt er Früchte. Manchmal weniger als früher — aber oft die süssesten.</p>
+      <p>So ähnlich ist es mit uns. Wir sind nicht mehr die jungen Bäume. Wir haben Stürme erlebt. Und doch können wir blühen. Können Frucht bringen. Vielleicht mit einer Süsse, die wir früher so nicht kannten.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== VIER QUELLEN =================== -->
+<section id="quellen">
+  <div class="section-head">
+    <div class="section-num">IMPULS I</div>
+    <h2>Die vier Quellen der Freude</h2>
+    <p class="lead">Schöpfung · Begegnung · Alltag · Erinnerung — sie stehen uns jeden Tag offen.</p>
+    <div class="divider-ornament">✦ ✦ ✦</div>
+  </div>
+
+  <div class="quellen-grid" id="quellenGrid">
+    <!-- SCHOEPFUNG -->
+    <div class="quelle-card" data-quelle="schoepfung">
+      <svg class="quelle-icon" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="20" r="8" fill="currentColor" opacity="0.85"/>
+        <path d="M8 38 Q 16 30, 24 32 Q 32 30, 40 38 L 40 42 L 8 42 Z" fill="currentColor" opacity="0.5"/>
+        <path d="M14 24 L 14 20 M 34 24 L 34 20 M 24 6 L 24 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <h3>Die Schöpfung</h3>
+      <p class="short">Jeder Sonnenaufgang, jeder Vogel am Morgen — ein Echo des göttlichen „sehr gut".</p>
+      <div class="verse">„Lobe den Herrn, meine Seele! Herr, mein Gott, wie gross bist du!" — Psalm 104, 1</div>
+      <div class="quelle-detail">
+        <p>Schon ganz am Anfang der Bibel wird sieben Mal gesagt: <em>„Und Gott sah, dass es gut war."</em> Am Ende sogar: <em>„Und siehe, es war sehr gut."</em></p>
+        <p>Die Schöpfung ist nicht neutral. Sie ist gut gemeint.</p>
+        <h4>Übung: Die fünf Sinne im Garten</h4>
+        <ul>
+          <li><strong>Sehen</strong> — eine Farbe, die dich heute berührt</li>
+          <li><strong>Hören</strong> — ein Klang, der dich erinnert</li>
+          <li><strong>Riechen</strong> — ein Duft, der heimkommt</li>
+          <li><strong>Schmecken</strong> — der Geschmack des Brotes, des Apfels, des Weins</li>
+          <li><strong>Fühlen</strong> — die Sonne auf der Haut, der Wind im Haar</li>
+        </ul>
+        <p><em>Psalm 104, 33:</em> „Ich will dem Herrn singen, solange ich lebe, will meinem Gott spielen, solange ich da bin."</p>
+      </div>
+    </div>
+
+    <!-- BEGEGNUNG -->
+    <div class="quelle-card" data-quelle="begegnung">
+      <svg class="quelle-icon" viewBox="0 0 48 48" fill="none">
+        <circle cx="17" cy="18" r="6" fill="currentColor"/>
+        <circle cx="31" cy="18" r="6" fill="currentColor"/>
+        <path d="M6 38 Q 17 28, 17 32 Q 17 28, 28 38 Z M 20 38 Q 31 28, 31 32 Q 31 28, 42 38 Z" fill="currentColor" opacity="0.6"/>
+      </svg>
+      <h3>Die Begegnung</h3>
+      <p class="short">„Es ist nicht gut, dass der Mensch allein ist." Im Alter werden die echten Begegnungen tiefer.</p>
+      <div class="verse">„Wo zwei oder drei in meinem Namen versammelt sind, da bin ich mitten unter ihnen." — Matthäus 18, 20</div>
+      <div class="quelle-detail">
+        <p>Der Mensch wurde nicht für die Einsamkeit geschaffen. Echte Freude wächst dort, wo wir einander wirklich begegnen: in der Ehe, in Freundschaften, in der Familie, in der Gemeinde.</p>
+        <h4>Im Alter wandelt sich diese Quelle</h4>
+        <ul>
+          <li>Manche Begegnungen werden seltener — andere gewinnen an Tiefe</li>
+          <li>Das Gespräch mit dem Enkelkind</li>
+          <li>Der Anruf eines alten Freundes</li>
+          <li>Die stille Hand der Frau, die uns seit Jahrzehnten begleitet</li>
+        </ul>
+        <p>Jede echte Begegnung ist auch eine Begegnung mit Christus.</p>
+      </div>
+    </div>
+
+    <!-- ALLTAG -->
+    <div class="quelle-card" data-quelle="alltag">
+      <svg class="quelle-icon" viewBox="0 0 48 48" fill="none">
+        <rect x="10" y="14" width="28" height="22" rx="3" fill="currentColor" opacity="0.4"/>
+        <path d="M16 14 V 8 M 32 14 V 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="10" y1="22" x2="38" y2="22" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="18" cy="29" r="2" fill="currentColor"/>
+        <circle cx="24" cy="29" r="2" fill="currentColor"/>
+        <circle cx="30" cy="29" r="2" fill="currentColor"/>
+      </svg>
+      <h3>Der Alltag</h3>
+      <p class="short">Der Morgenkaffee, der Weg zum Briefkasten, das warme Brot — der Alltag ist verborgenes Gold.</p>
+      <div class="verse">„Lernt von den Lilien des Feldes, wie sie wachsen ..." — Matthäus 6, 28</div>
+      <div class="quelle-detail">
+        <p>Die meisten unserer Tage sind keine Festtage. Genau hier liegt eine grosse Versuchung: das Alltägliche zu übersehen. Aber nichts ist selbstverständlich.</p>
+        <h4>Übung: Drei Geschenke pro Tag</h4>
+        <p>Eine kleine Schule der Freude. Nimm dir am Abend drei Minuten Zeit. Schreibe — oder denke ganz still — drei Dinge auf, die du heute geschenkt bekommen hast. Egal, wie klein.</p>
+        <ul>
+          <li>Ein Lächeln im Coop</li>
+          <li>Das Licht durch die Küchenvorhänge</li>
+          <li>Ein Anruf, ein Brief, ein Gedanke</li>
+        </ul>
+        <p>Wer das übt, entdeckt: Der Alltag ist nicht grau — er ist gefüllt mit verborgenem Gold.</p>
+      </div>
+    </div>
+
+    <!-- ERINNERUNG -->
+    <div class="quelle-card" data-quelle="erinnerung">
+      <svg class="quelle-icon" viewBox="0 0 48 48" fill="none">
+        <rect x="9" y="10" width="30" height="28" rx="2" fill="currentColor" opacity="0.85"/>
+        <rect x="13" y="14" width="22" height="16" fill="#fbf6ec"/>
+        <circle cx="19" cy="20" r="2" fill="currentColor"/>
+        <path d="M13 30 L 20 24 L 26 28 L 35 18 V 30 Z" fill="currentColor" opacity="0.6"/>
+        <line x1="14" y1="34" x2="34" y2="34" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <h3>Die Erinnerung</h3>
+      <p class="short">Mit den Jahren wächst ein Schatz: das gelebte Leben. Erinnerung heisst Vergegenwärtigen.</p>
+      <div class="verse">„Vergiss nicht, was er dir Gutes getan hat." — Psalm 103, 2</div>
+      <div class="quelle-detail">
+        <p>In der Bibel heisst Erinnerung niemals nur „Vergangenheit". Sie heisst: Vergegenwärtigen. Wenn Israel sich erinnerte, wurde Gottes Tat wieder lebendig.</p>
+        <h4>Die Schatzkarte deines Lebens</h4>
+        <p>Setz dich eine halbe Stunde hin. Nimm Papier. Zeichne eine Karte deines Lebens. Markiere:</p>
+        <ul>
+          <li>Berge der Freude — wo war Gipfelglück?</li>
+          <li>Quellen — wer hat dich getragen?</li>
+          <li>Wendepunkte — wo hat ein Wort, ein Mensch alles verändert?</li>
+          <li>Lichter — wo hat Gott still gewirkt, ohne dass du es damals merktest?</li>
+        </ul>
+        <p>Diese Karte ist dein Eigentum. Niemand kann sie dir nehmen.</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="center" style="font-style: italic; color: var(--ink-mute); margin-top: 20px;">Klicke auf eine Karte, um die Vertiefung zu öffnen.</p>
+</section>
+
+<!-- =================== SCHATTEN & LICHT =================== -->
+<section class="schatten-section" id="schatten">
+  <div class="section-head">
+    <div class="section-num">EHRLICHE WORTE</div>
+    <h2>Vier Schatten — vier Wege zurück</h2>
+    <p class="lead">Was uns die Freude raubt — und was sie wiederschenkt.</p>
+  </div>
+
+  <div class="schatten-grid">
+    <div class="schatten-card">
+      <div class="schatten-name">Verbitterung</div>
+      <div class="schatten-desc">Alte Verletzungen, die wir festhalten. Sie nähren sich von der Wiederholung.</div>
+      <div class="schatten-light">
+        <strong>Weg zurück: Vergebung</strong>
+        <p>Verbitterung weicht, wo wir bewusst loslassen — und vergeben, weil uns vergeben wurde.</p>
+      </div>
+    </div>
+    <div class="schatten-card">
+      <div class="schatten-name">Vergleich</div>
+      <div class="schatten-desc">Der Blick auf das, was andere haben, können, sind. Wer vergleicht, sieht nie mehr, was er selber bekommen hat.</div>
+      <div class="schatten-light">
+        <strong>Weg zurück: Dankbarkeit</strong>
+        <p>Vergleich verstummt, wo wir das eigene Leben als Geschenk wahrnehmen lernen.</p>
+      </div>
+    </div>
+    <div class="schatten-card">
+      <div class="schatten-name">Sorge</div>
+      <div class="schatten-desc">Der Geist eilt der Wirklichkeit voraus, malt die Zukunft schwarz. Die meisten Sorgen treffen nie ein — aber sie rauben heute die Freude.</div>
+      <div class="schatten-light">
+        <strong>Weg zurück: Vertrauen</strong>
+        <p>Sorge wird kleiner, wo wir den Tag bewusst in Gottes Hand legen — heute genügt für heute.</p>
+      </div>
+    </div>
+    <div class="schatten-card">
+      <div class="schatten-name">Schuld</div>
+      <div class="schatten-desc">Was wir versäumt, falsch gemacht, jemandem angetan haben. Wenn sie nicht vor Gott getragen wird, frisst sie still von innen.</div>
+      <div class="schatten-light">
+        <strong>Weg zurück: Beichte</strong>
+        <p>Schuld verliert ihre Macht, wo sie ausgesprochen, gehört und vergeben wird.</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="center" style="margin-top: 40px; font-family: var(--display); font-style: italic; font-size: 20px; color: var(--accent-soft);">„Eine fröhliche Seele tut wohl wie eine Arznei." — Sprichwörter 17, 22</p>
+</section>
+
+<!-- =================== CHRISTUS =================== -->
+<section class="christus-bg" id="christus">
+  <div style="max-width: var(--max); margin: 0 auto;">
+    <div class="section-head">
+      <div class="section-num">IMPULS II</div>
+      <h2>Die Quelle hat einen Namen</h2>
+      <p class="lead">Hinter allen Quellen steht eine Quelle: Jesus Christus.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 50px;">
+      <div style="background: var(--paper); padding: 36px 32px; border-radius: var(--radius-lg); box-shadow: var(--shadow); border-top: 4px solid var(--accent);">
+        <h3 style="font-family: var(--display); font-size: 26px; color: var(--accent); margin-bottom: 14px; font-weight: 500;">Am Brunnen von Sychar</h3>
+        <p style="color: var(--ink-soft); margin-bottom: 16px;">In der Mittagshitze sitzt Jesus am Brunnen. Er bittet eine Frau um Wasser — und schenkt ihr die Quelle selbst.</p>
+        <div style="padding: 16px 20px; background: var(--bg-soft); border-left: 3px solid var(--accent-2); border-radius: 6px; font-family: var(--display); font-style: italic; color: var(--ink);">
+          „Wer aber von dem Wasser trinkt, das ich ihm geben werde, wird niemals mehr Durst haben."
+          <div style="font-family: var(--caps); font-style: normal; font-size: 11px; letter-spacing: 0.2em; color: var(--accent); margin-top: 10px;">JOHANNES 4, 14</div>
+        </div>
+      </div>
+      <div style="background: var(--paper); padding: 36px 32px; border-radius: var(--radius-lg); box-shadow: var(--shadow); border-top: 4px solid var(--accent);">
+        <h3 style="font-family: var(--display); font-size: 26px; color: var(--accent); margin-bottom: 14px; font-weight: 500;">Auf dem Weg nach Emmaus</h3>
+        <p style="color: var(--ink-soft); margin-bottom: 16px;">Zwei Enttäuschte gehen den Weg zurück. Ein Fremder geht mit. Beim Brotbrechen geht ihnen das Herz auf.</p>
+        <div style="padding: 16px 20px; background: var(--bg-soft); border-left: 3px solid var(--accent-2); border-radius: 6px; font-family: var(--display); font-style: italic; color: var(--ink);">
+          „Brannte uns nicht das Herz, als er unterwegs mit uns redete?"
+          <div style="font-family: var(--caps); font-style: normal; font-size: 11px; letter-spacing: 0.2em; color: var(--accent); margin-top: 10px;">LUKAS 24, 32</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family: var(--display); font-size: 30px; text-align: center; margin-bottom: 30px; color: var(--ink); font-weight: 500;">Vier Orte, an denen wir ihm heute begegnen</h3>
+
+    <div class="christus-grid">
+      <div class="christus-ort">
+        <h3>Im Wort</h3>
+        <p>Die Heilige Schrift ist kein Buch über Gott — sie ist Gottes Sprechen an uns. Auch heute. Nimm das Evangelium zur Hand. Lies langsam. Ein Vers genügt.</p>
+      </div>
+      <div class="christus-ort">
+        <h3>In der Eucharistie</h3>
+        <p>Im Brechen des Brotes wird er gegenwärtig — wie bei den Emmaus-Jüngern. Die Sonntagsmesse ist das Herz der Woche.</p>
+      </div>
+      <div class="christus-ort">
+        <h3>Im Gebet</h3>
+        <p>Das stille Du. Das Vaterunser. Der Rosenkranz. Die Anbetung vor dem Tabernakel. Beten ist nicht Leistung — Beten ist Atmen vor Gott.</p>
+      </div>
+      <div class="christus-ort">
+        <h3>Im Nächsten</h3>
+        <p>„Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan." (Matthäus 25, 40) — Christus begegnet uns im Gesicht des Anderen.</p>
+      </div>
+    </div>
+
+    <!-- Magnifikat -->
+    <div style="margin-top: 60px; padding: 50px 44px; background: linear-gradient(135deg, var(--paper) 0%, var(--bg-soft) 100%); border-radius: var(--radius-lg); box-shadow: var(--shadow); text-align: center;">
+      <div style="font-family: var(--caps); letter-spacing: 0.25em; color: var(--accent-2); font-size: 12px; margin-bottom: 12px;">MARIA — CAUSA NOSTRAE LAETITIAE</div>
+      <h3 style="font-family: var(--display); font-size: 30px; color: var(--accent); margin-bottom: 24px; font-weight: 500;">Das Magnifikat — Lied der Freude</h3>
+      <p style="font-family: var(--display); font-style: italic; font-size: 19px; line-height: 1.65; color: var(--ink); max-width: 680px; margin: 0 auto;">
+        „Meine Seele preist die Grösse des Herrn, und mein Geist jubelt über Gott, meinen Retter. Denn auf die Niedrigkeit seiner Magd hat er geschaut. Siehe, von nun an preisen mich selig alle Geschlechter. Denn der Mächtige hat Grosses an mir getan, und sein Name ist heilig."
+      </p>
+      <div style="font-family: var(--caps); letter-spacing: 0.2em; color: var(--accent); font-size: 12px; margin-top: 20px;">LUKAS 1, 46–49</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== ALTER =================== -->
+<section id="alter">
+  <div class="section-head">
+    <div class="section-num">IMPULS III</div>
+    <h2>Auch im Alter Frucht tragen</h2>
+    <p class="lead">Vom Empfangen zum Weitergeben. Die Würde der dritten Lebensphase.</p>
+  </div>
+
+  <div class="alter-grid">
+    <div class="alter-col dark">
+      <h3>Was uns wirklich begegnet</h3>
+      <ul>
+        <li><strong>Verluste</strong> — Eltern, Geschwister, Freunde sind gegangen. Manche Träume sind nicht erfüllt worden.</li>
+        <li><strong>Krankheit</strong> — Der Körper meldet sich. Was selbstverständlich war, kostet jetzt Mühe.</li>
+        <li><strong>Einsamkeit</strong> — Die Wohnung ist still. Die Tage manchmal lang.</li>
+        <li><strong>Begrenztheit</strong> — Die Zeit wird kürzer. Manche Pläne werden nicht mehr verwirklicht.</li>
+      </ul>
+    </div>
+    <div class="alter-col light">
+      <h3>Und doch — Schätze des Alters</h3>
+      <ul>
+        <li><strong>Reife</strong> — eine Tiefe, die Junge so noch nicht haben können.</li>
+        <li><strong>Geduld</strong> — wir müssen nicht mehr alles sofort.</li>
+        <li><strong>Klarheit</strong> — wir wissen, was zählt und was nicht.</li>
+        <li><strong>Zeugnis</strong> — gerade jetzt sind wir gerufen, Zeugen einer Freude zu sein, die die Welt braucht.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Psalm 92 Box -->
+  <div style="margin-top: 50px; padding: 40px; background: linear-gradient(135deg, var(--paper) 0%, var(--bg-soft) 100%); border-radius: var(--radius-lg); box-shadow: var(--shadow); border-left: 5px solid var(--accent-2);">
+    <div style="font-family: var(--caps); letter-spacing: 0.25em; color: var(--accent); font-size: 12px; margin-bottom: 14px;">PSALM 92 — FRUCHT IM ALTER</div>
+    <p style="font-family: var(--display); font-style: italic; font-size: 19px; line-height: 1.6; color: var(--ink);">
+      „Der Gerechte gedeiht wie die Palme, er wächst wie die Zedern des Libanon. Gepflanzt im Haus des Herrn, gedeihen sie in den Vorhöfen unseres Gottes. <strong style="color: var(--accent); font-weight: 600;">Noch im Alter tragen sie Frucht, sind voll Saft und Frische</strong>, um zu verkünden: Gerecht ist der Herr, mein Fels, an dem kein Unrecht ist."
+    </p>
+    <div style="font-family: var(--caps); letter-spacing: 0.2em; color: var(--accent); font-size: 12px; margin-top: 14px;">PSALM 92, 13–16</div>
+  </div>
+
+  <!-- Vier Wege der Weitergabe -->
+  <h3 style="font-family: var(--display); font-size: 28px; text-align: center; margin: 60px 0 30px; color: var(--ink); font-weight: 500;">Vier Wege, wie deine Freude andere erreicht</h3>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px;">
+    <div style="background: var(--paper); padding: 28px 24px; border-radius: var(--radius); box-shadow: var(--shadow); text-align: center;">
+      <div style="font-size: 36px; margin-bottom: 10px;">👨‍👩‍👧</div>
+      <h4 style="font-family: var(--display); color: var(--accent); font-size: 20px; margin-bottom: 10px; font-weight: 500;">In der Familie</h4>
+      <p style="color: var(--ink-soft); font-size: 15px;">Sie sehen dich am genauesten. Hier zeigt sich, ob deine Freude echt ist.</p>
+    </div>
+    <div style="background: var(--paper); padding: 28px 24px; border-radius: var(--radius); box-shadow: var(--shadow); text-align: center;">
+      <div style="font-size: 36px; margin-bottom: 10px;">👴</div>
+      <h4 style="font-family: var(--display); color: var(--accent); font-size: 20px; margin-bottom: 10px; font-weight: 500;">An die Enkel</h4>
+      <p style="color: var(--ink-soft); font-size: 15px;">Enkel spüren, was du vorlebst. Eine Generation kann den Glauben an die übernächste reichen.</p>
+    </div>
+    <div style="background: var(--paper); padding: 28px 24px; border-radius: var(--radius); box-shadow: var(--shadow); text-align: center;">
+      <div style="font-size: 36px; margin-bottom: 10px;">⛪</div>
+      <h4 style="font-family: var(--display); color: var(--accent); font-size: 20px; margin-bottom: 10px; font-weight: 500;">In der Gemeinde</h4>
+      <p style="color: var(--ink-soft); font-size: 15px;">Die Anwesenheit in der Messe. Das offene Wort. Gemeinde lebt davon, dass jemand da ist.</p>
+    </div>
+    <div style="background: var(--paper); padding: 28px 24px; border-radius: var(--radius); box-shadow: var(--shadow); text-align: center;">
+      <div style="font-size: 36px; margin-bottom: 10px;">🕯️</div>
+      <h4 style="font-family: var(--display); color: var(--accent); font-size: 20px; margin-bottom: 10px; font-weight: 500;">Im stillen Zeugnis</h4>
+      <p style="color: var(--ink-soft); font-size: 15px;">Ein freundliches Grüssen, ein geduldiges Hören. Stille Zeugen sind die wirksamsten.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =================== APOTHEKE DER FREUDE =================== -->
+<section id="apotheke">
+  <div class="section-head">
+    <div class="section-num">FÜR TRÜBE TAGE</div>
+    <h2>Die Apotheke der Freude</h2>
+    <p class="lead">Wenn die Freude schwindet — konkrete Schritte für konkrete Stimmungen.</p>
+  </div>
+
+  <div class="apotheke">
+    <h3>Was tut dir heute weh?</h3>
+    <p class="sub">Wähle deine heutige Situation. Du bekommst einen konkreten Weg.</p>
+
+    <div class="apotheke-tabs" id="apothekeTabs">
+      <button class="apotheke-tab active" data-tab="muede">Müde</button>
+      <button class="apotheke-tab" data-tab="einsam">Einsam</button>
+      <button class="apotheke-tab" data-tab="aerger">Verärgert</button>
+      <button class="apotheke-tab" data-tab="sorge">Voller Sorgen</button>
+      <button class="apotheke-tab" data-tab="leer">Leer</button>
+      <button class="apotheke-tab" data-tab="schuld">Schuldig</button>
+      <button class="apotheke-tab" data-tab="trauer">Traurig</button>
+      <button class="apotheke-tab" data-tab="dankbar">Dankbar</button>
+    </div>
+
+    <div class="apotheke-content">
+      <div class="apotheke-panel active" id="panel-muede">
+        <h4>Wenn du müde bist</h4>
+        <p>Müdigkeit ist kein Feind. Sie ist eine Einladung.</p>
+        <ol>
+          <li>Setze dich ruhig hin. Lege die Hände in den Schoss.</li>
+          <li>Atme dreimal tief — Einatmen 4 Sek., Halten 4 Sek., Ausatmen 6 Sek.</li>
+          <li>Sage innerlich: „Herr, ich bin hier. Müde, aber bei dir."</li>
+          <li>Bleib 5 Minuten still. Mehr nicht. Mehr brauchst du heute nicht.</li>
+        </ol>
+        <div class="panel-verse">
+          „Kommt alle zu mir, die ihr mühselig und beladen seid! Ich will euch Ruhe verschaffen." — Matthäus 11, 28
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-einsam">
+        <h4>Wenn du einsam bist</h4>
+        <p>Einsamkeit ist Hunger nach Begegnung. Sie ist niemals Strafe — sie ist Ruf.</p>
+        <ol>
+          <li>Ruf jemanden an. Nicht warten. Heute. Eine Person, die du vermisst.</li>
+          <li>Geh hinaus, wenn möglich. Ein Spaziergang von 20 Minuten verändert die Chemie deines Körpers.</li>
+          <li>Sprich mit Gott wie mit einem Freund. Erzähle, was du vermisst.</li>
+          <li>Erinnere dich: „Wo zwei oder drei … " — beten heisst nie allein sein.</li>
+        </ol>
+        <div class="panel-verse">
+          „Ich bin bei euch alle Tage bis zum Ende der Welt." — Matthäus 28, 20
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-aerger">
+        <h4>Wenn du verärgert bist</h4>
+        <p>Ärger ist ein Signal. Höre, was er dir sagen will.</p>
+        <ol>
+          <li>Nicht jetzt reagieren. Erst zur Ruhe kommen.</li>
+          <li>Schreibe auf: Was hat mich wirklich getroffen? Worunter liegt der Ärger?</li>
+          <li>Wenn nötig: Vergeben. Nicht weil der andere es verdient, sondern weil du frei sein willst.</li>
+          <li>Bringe deinen Ärger vor Gott. Er kann ihn tragen.</li>
+        </ol>
+        <div class="panel-verse">
+          „Lasst die Sonne über eurem Zorn nicht untergehen." — Epheser 4, 26
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-sorge">
+        <h4>Wenn du voller Sorgen bist</h4>
+        <p>Die meisten Sorgen treffen nie ein. Aber sie rauben heute die Freude.</p>
+        <ol>
+          <li>Schreibe deine Sorgen auf. Alle. Ungeschönt.</li>
+          <li>Trenne: Was kann ich beeinflussen? Was nicht?</li>
+          <li>Das, was du nicht ändern kannst, lege in Gottes Hände. Buchstäblich — geöffnete Hände.</li>
+          <li>Das, was du ändern kannst, tu heute den kleinsten möglichen Schritt.</li>
+        </ol>
+        <div class="panel-verse">
+          „Sorgt euch nicht um morgen; denn der morgige Tag wird für sich selber sorgen." — Matthäus 6, 34
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-leer">
+        <h4>Wenn du dich leer fühlst</h4>
+        <p>Leere ist nicht das Ende. Sie ist Raum, der gefüllt werden will.</p>
+        <ol>
+          <li>Nicht sofort füllen — nicht mit Fernsehen, Essen, Internet.</li>
+          <li>Bleibe einen Moment in der Leere. Spüre sie. Sie macht dich nicht kaputt.</li>
+          <li>Frage: Was würde mein Herz heute wirklich nähren? Ein Gespräch? Musik? Ein Spaziergang? Stille?</li>
+          <li>Schenke dir dieses eine, kleine, gute Ding.</li>
+        </ol>
+        <div class="panel-verse">
+          „Bei dir ist die Quelle des Lebens, in deinem Licht schauen wir das Licht." — Psalm 36, 10
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-schuld">
+        <h4>Wenn du dich schuldig fühlst</h4>
+        <p>Schuld, die ausgesprochen wird, verliert ihre Macht.</p>
+        <ol>
+          <li>Schaue ehrlich hin: Was genau habe ich getan oder gelassen?</li>
+          <li>Wenn möglich: Bitte den Menschen um Vergebung, dem du wehgetan hast.</li>
+          <li>Geh zur Beichte. Bald. Nicht aufschieben.</li>
+          <li>Dann: lass es. Wirklich. Gott vergisst — du darfst es auch.</li>
+        </ol>
+        <div class="panel-verse">
+          „Wenn unsere Sünden auch rot wie Scharlach sind, weiss wie Schnee werden sie." — Jesaja 1, 18
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-trauer">
+        <h4>Wenn du traurig bist</h4>
+        <p>Trauer ist die Liebe, die niemanden mehr umarmen kann. Sie ist heilig.</p>
+        <ol>
+          <li>Erlaube dir die Trauer. Sie ist kein Versagen.</li>
+          <li>Sprich mit jemandem, der dich versteht. Auch wenn es nur Schweigen ist.</li>
+          <li>Erinnere dich an den, den du vermisst — mit Dankbarkeit, nicht nur mit Schmerz.</li>
+          <li>Glaube: Die Toten leben. In Christus ist nichts verloren.</li>
+        </ol>
+        <div class="panel-verse">
+          „Er wird alle Tränen von ihren Augen abwischen: Der Tod wird nicht mehr sein, keine Trauer, keine Klage, keine Mühsal." — Offenbarung 21, 4
+        </div>
+      </div>
+
+      <div class="apotheke-panel" id="panel-dankbar">
+        <h4>Wenn du dankbar bist</h4>
+        <p>Dankbarkeit ist der natürliche Klang einer gesunden Seele. Genie sie — und gib sie weiter.</p>
+        <ol>
+          <li>Sage es. Laut. Zu Gott und zu mindestens einem Menschen heute.</li>
+          <li>Schreibe das, wofür du dankbar bist, auf ein Blatt. Hebe es auf.</li>
+          <li>Tue jemandem etwas Gutes — als Echo dessen, was du empfangen hast.</li>
+          <li>Singe oder summe etwas. Dankbarkeit will Stimme werden.</li>
+        </ol>
+        <div class="panel-verse">
+          „Dankt dem Herrn, denn er ist gütig, denn seine Huld währt ewig." — Psalm 118, 1
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== PSYCHOLOGIE =================== -->
+<section id="psychologie">
+  <div class="section-head">
+    <div class="section-num">EIN ZWEITES LICHT</div>
+    <h2>Was die Psychologie zur Freude weiss</h2>
+    <p class="lead">Glaube und Wissenschaft widersprechen sich nicht — sie vertiefen einander.</p>
+  </div>
+
+  <div class="psych-grid">
+    <div class="psych-card">
+      <div class="who">MARTIN SELIGMAN</div>
+      <h3>PERMA — die fünf Säulen</h3>
+      <p>Aufblühen geschieht in fünf Räumen: <strong>P</strong>ositive Gefühle, <strong>E</strong>ngagement (Flow), <strong>R</strong>elationships (Beziehungen), <strong>M</strong>eaning (Sinn), <strong>A</strong>ccomplishment (Bewältigung).</p>
+      <div class="bridge">Christlich gelesen: Liebe, Hingabe, Gemeinschaft, Berufung, Hoffnung. Die Psychologie hat wiederentdeckt, was das Evangelium immer wusste.</div>
+    </div>
+
+    <div class="psych-card">
+      <div class="who">VIKTOR FRANKL</div>
+      <h3>Der Wille zum Sinn</h3>
+      <p>Frankl entdeckte im Konzentrationslager: Wer einen Sinn hat, kann (fast) jedes Wie ertragen. Sinn entsteht durch Werke, Erleben und Haltung — auch im Leid.</p>
+      <div class="bridge">Christlich gelesen: Sinn hat einen Namen. Christus hat das Leid bewohnt und ihm einen Boden gegeben. „Mit ihm sterben — mit ihm leben."</div>
+    </div>
+
+    <div class="psych-card">
+      <div class="who">ERIK ERIKSON</div>
+      <h3>Integrität versus Verzweiflung</h3>
+      <p>Die Lebensaufgabe der späten Jahre: das eigene Leben annehmen, wie es war — mit Licht und Schatten. Wer das schafft, gewinnt <em>Weisheit</em>.</p>
+      <div class="bridge">Christlich gelesen: Das ist der Apfelbaum. Knorrig, vernarbt — und doch fruchttragend. Versöhnung mit dem eigenen Leben ist eine Form der Heiligkeit.</div>
+    </div>
+
+    <div class="psych-card">
+      <div class="who">ROBERT EMMONS</div>
+      <h3>Dankbarkeit macht messbar glücklich</h3>
+      <p>Über 25 Jahre Forschung: Wer regelmässig — und sei es nur einmal pro Woche — drei Dinge notiert, für die er dankbar ist, wird messbar glücklicher, gesünder, sozialer.</p>
+      <div class="bridge">Christlich gelesen: Das Examen des Ignatius — der dankbare Abendrückblick — war 400 Jahre vor der Wissenschaft die Praxis dieser Erkenntnis.</div>
+    </div>
+
+    <div class="psych-card">
+      <div class="who">RESILIENZ-FORSCHUNG</div>
+      <h3>Was alte Menschen stark macht</h3>
+      <p>Studien zeigen: Resiliente Menschen im Alter haben drei Dinge — <strong>Beziehungen</strong> (gepflegt!), <strong>Bedeutung</strong> (eine Aufgabe, ein Warum) und <strong>Bewältigung</strong> (sie haben Erfahrung mit Krisen).</p>
+      <div class="bridge">Christlich gelesen: Gemeinde, Berufung, Glaube. Was die Forschung als Resilienzfaktoren nennt, sind die alten Schätze der Kirche.</div>
+    </div>
+
+    <div class="psych-card">
+      <div class="who">MIHALY CSIKSZENTMIHALYI</div>
+      <h3>Flow — die kleine Ekstase</h3>
+      <p>Wenn wir in einer Tätigkeit aufgehen — Garten, Musik, Schreinerei, Kochen, Gebet — vergeht die Zeit. Das Selbst tritt zurück. Das ist Glück, das sich selbst nicht beobachtet.</p>
+      <div class="bridge">Christlich gelesen: Was die Mystiker „sich verlieren in Gott" nennen, ist verwandt. Auch das Beten kann Flow werden.</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== DANKBARKEITS-UEBUNG =================== -->
+<section>
+  <div class="section-head">
+    <div class="section-num">ÜBUNG FÜR HEUTE</div>
+    <h2>Drei Geschenke</h2>
+    <p class="lead">Eine kleine Schule der Freude — heute Abend, in drei Minuten.</p>
+  </div>
+
+  <div class="dankbar">
+    <h3>Was wurde dir heute geschenkt?</h3>
+    <p class="sub">Schreibe drei Dinge auf, für die du heute dankbar bist — auch kleine. Vor allem kleine.</p>
+
+    <div class="dankbar-inputs">
+      <div class="dankbar-input">
+        <div class="num">1</div>
+        <input type="text" id="d1" placeholder="z.B. das Licht am Morgen, ein Gespräch, das warme Brot ...">
+      </div>
+      <div class="dankbar-input">
+        <div class="num">2</div>
+        <input type="text" id="d2" placeholder="z.B. ein Anruf, das vertraute Lied, der Spaziergang ...">
+      </div>
+      <div class="dankbar-input">
+        <div class="num">3</div>
+        <input type="text" id="d3" placeholder="z.B. ein Gedanke, der getragen hat, ein stiller Augenblick ...">
+      </div>
+    </div>
+
+    <div class="dankbar-actions">
+      <button class="primary" onclick="saveDank()">In meinem Geräte speichern</button>
+      <button onclick="showSaved()">Frühere Einträge anzeigen</button>
+      <button onclick="clearDank()">Felder leeren</button>
+    </div>
+    <div id="dankSaved" style="margin-top: 20px; padding: 18px; background: var(--bg-soft); border-radius: 10px; display: none; color: var(--ink-soft); font-size: 14px;"></div>
+  </div>
+</section>
+
+<!-- =================== BREVIER =================== -->
+<section id="brevier">
+  <div class="section-head">
+    <div class="section-num">EIN KLEINES BREVIER</div>
+    <h2>Drei Zeiten am Tag</h2>
+    <p class="lead">Eine einfache Struktur, die jeden Tag trägt.</p>
+  </div>
+
+  <div class="brevier">
+    <div class="brevier-zeit">
+      <div class="symbol">🌅</div>
+      <h4>Morgen</h4>
+      <div class="duration">5 MINUTEN</div>
+      <ol>
+        <li>Bekreuzigen — „Im Namen des Vaters …"</li>
+        <li>„Heute ist der Tag, den der Herr gemacht hat. Wir wollen jubeln und uns an ihm freuen." (Ps 118, 24)</li>
+        <li>Eine Bitte für den Tag.</li>
+        <li>Drei Atemzüge in Stille.</li>
+        <li>Vaterunser.</li>
+      </ol>
+    </div>
+    <div class="brevier-zeit">
+      <div class="symbol">☀️</div>
+      <h4>Mittag</h4>
+      <div class="duration">3 MINUTEN</div>
+      <ol>
+        <li>Innehalten. Wo bin ich gerade?</li>
+        <li>„Bei dir ist die Quelle des Lebens." (Ps 36, 10)</li>
+        <li>Atme drei Mal tief.</li>
+        <li>Sage „Danke" für etwas Konkretes vom Vormittag.</li>
+      </ol>
+    </div>
+    <div class="brevier-zeit">
+      <div class="symbol">🌙</div>
+      <h4>Abend</h4>
+      <div class="duration">10 MINUTEN</div>
+      <ol>
+        <li>Rückblick: Wo war Gott heute?</li>
+        <li>Drei Geschenke des Tages benennen.</li>
+        <li>Wo bin ich schuldig geworden? — kurz hinhalten.</li>
+        <li>Bitte für die Nacht.</li>
+        <li>„In deine Hände lege ich meinen Geist." (Ps 31, 6)</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- =================== BIBELSTELLEN =================== -->
+<section class="bibel-stellen" id="bibel">
+  <div class="section-head">
+    <div class="section-num">ALLE BIBELSTELLEN</div>
+    <h2>Bibel zum Mitnehmen</h2>
+    <p class="lead">Alle Worte der Schrift, die uns durch diese Tage getragen haben — zum Nachlesen, jederzeit.</p>
+  </div>
+
+  <div class="bibel-search">
+    <input type="text" id="bibelSearch" placeholder="Suchen — z.B. Freude, Psalm, Quelle ...">
+  </div>
+
+  <div class="bibel-list" id="bibelList">
+    <div class="bibel-item">
+      <div class="stelle">PSALM 16, 11</div>
+      <div class="text">„Du zeigst mir den Pfad zum Leben. Vor deinem Angesicht ist Freude in Fülle, Wonnen in deiner Rechten für alle Zeit."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 36, 10</div>
+      <div class="text">„Bei dir ist die Quelle des Lebens, in deinem Licht schauen wir das Licht."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 92, 13–15</div>
+      <div class="text">„Der Gerechte gedeiht wie die Palme, er wächst wie die Zedern des Libanon. Gepflanzt im Haus des Herrn, gedeihen sie in den Vorhöfen unseres Gottes. Noch im Alter tragen sie Frucht, sind voll Saft und Frische."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 103, 2</div>
+      <div class="text">„Lobe den Herrn, meine Seele, und vergiss nicht, was er dir Gutes getan hat."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 104, 1.33</div>
+      <div class="text">„Lobe den Herrn, meine Seele! Herr, mein Gott, wie gross bist du! ... Ich will dem Herrn singen, solange ich lebe, will meinem Gott spielen, solange ich da bin."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 118, 24</div>
+      <div class="text">„Dies ist der Tag, den der Herr gemacht hat. Wir wollen jubeln und uns an ihm freuen."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">SPRICHWÖRTER 16, 31</div>
+      <div class="text">„Graues Haar ist eine prächtige Krone, auf dem Weg der Gerechtigkeit findet man sie."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">SPRICHWÖRTER 17, 22</div>
+      <div class="text">„Eine fröhliche Seele tut wohl wie eine Arznei, aber ein bedrücktes Gemüt lässt die Glieder verdorren."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">JESAJA 1, 18</div>
+      <div class="text">„Wenn eure Sünden auch rot wie Scharlach sind, weiss wie Schnee werden sie."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">NEHEMIA 8, 10</div>
+      <div class="text">„Die Freude am Herrn ist eure Stärke."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">MATTHÄUS 6, 28–33</div>
+      <div class="text">„Lernt von den Lilien des Feldes, wie sie wachsen ... Sucht zuerst sein Reich und seine Gerechtigkeit, dann wird euch alles andere dazugegeben."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">MATTHÄUS 11, 28</div>
+      <div class="text">„Kommt alle zu mir, die ihr mühselig und beladen seid! Ich will euch Ruhe verschaffen."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">MATTHÄUS 18, 20</div>
+      <div class="text">„Wo zwei oder drei in meinem Namen versammelt sind, da bin ich mitten unter ihnen."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">MATTHÄUS 25, 40</div>
+      <div class="text">„Was ihr für einen meiner geringsten Brüder getan habt, das habt ihr mir getan."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">MATTHÄUS 28, 20</div>
+      <div class="text">„Ich bin bei euch alle Tage bis zum Ende der Welt."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">LUKAS 1, 46–47</div>
+      <div class="text">„Meine Seele preist die Grösse des Herrn, und mein Geist jubelt über Gott, meinen Retter."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">LUKAS 24, 32</div>
+      <div class="text">„Brannte uns nicht das Herz, als er unterwegs mit uns redete und uns den Sinn der Schrift erschloss?"</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">JOHANNES 4, 13–14</div>
+      <div class="text">„Wer von diesem Wasser trinkt, wird wieder Durst bekommen. Wer aber von dem Wasser trinkt, das ich ihm geben werde, wird niemals mehr Durst haben; vielmehr wird das Wasser, das ich ihm gebe, in ihm zur sprudelnden Quelle werden, deren Wasser ewiges Leben schenkt."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">JOHANNES 10, 10</div>
+      <div class="text">„Ich bin gekommen, damit sie das Leben haben und es in Fülle haben."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">JOHANNES 15, 5.11</div>
+      <div class="text">„Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und in wem ich bleibe, der bringt reiche Frucht ... Dies habe ich euch gesagt, damit meine Freude in euch ist und damit eure Freude vollkommen wird."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">JOHANNES 16, 22</div>
+      <div class="text">„Auch ihr seid jetzt bekümmert. Aber ich werde euch wiedersehen; dann wird euer Herz sich freuen und niemand nimmt euch eure Freude."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">1 KORINTHER 2, 9</div>
+      <div class="text">„Was kein Auge gesehen und kein Ohr gehört hat, was keinem Menschen in den Sinn gekommen ist, das hat Gott bereitet für die, die ihn lieben."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">GALATER 5, 22</div>
+      <div class="text">„Die Frucht des Geistes aber ist Liebe, Freude, Friede, Langmut, Freundlichkeit, Güte, Treue, Sanftmut und Selbstbeherrschung."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">EPHESER 4, 26</div>
+      <div class="text">„Lasst die Sonne über eurem Zorn nicht untergehen."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">OFFENBARUNG 21, 3–4</div>
+      <div class="text">„Seht, die Wohnung Gottes unter den Menschen! Er wird in ihrer Mitte wohnen, und sie werden sein Volk sein ... Er wird alle Tränen von ihren Augen abwischen: Der Tod wird nicht mehr sein, keine Trauer, keine Klage, keine Mühsal."</div>
+    </div>
+    <div class="bibel-item">
+      <div class="stelle">PSALM 31, 6</div>
+      <div class="text">„In deine Hände lege ich meinen Geist; du hast mich erlöst, Herr, du treuer Gott."</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== ABSCHLUSS =================== -->
+<section class="abschluss">
+  <div class="section-num" style="margin-bottom: 14px;">ZUM ABSCHIED</div>
+  <h2>Ihr seid Zeugen einer Freude,<br>die die Welt braucht.</h2>
+  <p class="segen">Geht und tragt sie weiter — in eure Familien, in die Gemeinde, in die Welt. Und wenn euch die Kraft ausgeht: kommt zurück an diese Quelle.</p>
+  <div style="display: inline-block; padding: 24px 36px; background: var(--paper); border-top: 2px solid var(--accent-2); border-bottom: 2px solid var(--accent-2); box-shadow: var(--shadow); margin-top: 20px;">
+    <p style="font-family: var(--display); font-style: italic; font-size: 22px; color: var(--accent); line-height: 1.4;">„Die Freude am Herrn ist eure Stärke."</p>
+    <p style="font-family: var(--caps); font-size: 12px; letter-spacing: 0.25em; color: var(--ink-mute); margin-top: 12px;">NEHEMIA 8, 10</p>
+  </div>
+  <div class="signature">EINKEHRTAGE 2026 · AUFBRECHEN ZUR QUELLE DER FREUDE</div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer>
+  <p class="verse">„Vor deinem Angesicht ist Freude in Fülle."</p>
+  <p>Begleitseite zu den Einkehrtagen 2026</p>
+  <p style="margin-top: 14px; opacity: 0.6;">Diese Seite ist ein leiser Begleiter. Komme zurück, wann immer du sie brauchst.</p>
+  <p style="margin-top: 8px; opacity: 0.5; font-size: 12px;">Im Gebet verbunden mit Pater Klaus.</p>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Nach oben">↑</button>
+
+<!-- =================== SCRIPTS =================== -->
+<script>
+// === NAVIGATION TOGGLE ===
+document.getElementById('navToggle').addEventListener('click', function() {
+  document.getElementById('navlinks').classList.toggle('open');
+});
+
+// === TAGES-IMPULS (zufaellig) ===
+const dailyImpulse = [
+  {
+    quote: "Dies habe ich euch gesagt, damit meine Freude in euch ist und damit eure Freude vollkommen wird.",
+    source: "Johannes 15, 11",
+    thought: "Es ist seine Freude. Nicht etwas, was wir produzieren müssen. Etwas, was er in uns hineinlegen will. Wo darf seine Freude heute in dir lebendig werden?"
+  },
+  {
+    quote: "Vor deinem Angesicht ist Freude in Fülle.",
+    source: "Psalm 16, 11",
+    thought: "Freude in Fülle — nicht eine kleine, knappe Portion. Fülle. Heute schon. Vor seinem Angesicht. Wo siehst du heute in sein Angesicht?"
+  },
+  {
+    quote: "Noch im Alter tragen sie Frucht, sind voll Saft und Frische.",
+    source: "Psalm 92, 15",
+    thought: "Der alte Apfelbaum. Vielleicht weniger Äpfel als früher — aber oft die süssesten. Welche Frucht trägst du heute?"
+  },
+  {
+    quote: "Bei dir ist die Quelle des Lebens.",
+    source: "Psalm 36, 10",
+    thought: "Nicht: bei dir ist eine Quelle. Sondern: bei dir ist die Quelle. Heute kannst du wieder daraus trinken. Tu es."
+  },
+  {
+    quote: "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt ... der bringt reiche Frucht.",
+    source: "Johannes 15, 5",
+    thought: "Frucht kommt vom Bleiben, nicht vom Anstrengen. Heute musst du nichts leisten. Du darfst bleiben."
+  },
+  {
+    quote: "Die Freude am Herrn ist eure Stärke.",
+    source: "Nehemia 8, 10",
+    thought: "Nicht: die Stärke macht freudig. Sondern: die Freude macht stark. Suche heute zuerst die Freude — die Kraft folgt."
+  },
+  {
+    quote: "Kommt alle zu mir, die ihr mühselig und beladen seid! Ich will euch Ruhe verschaffen.",
+    source: "Matthäus 11, 28",
+    thought: "Komm. Heute. So wie du bist. Mit allem, was schwer ist. Er weiss schon."
+  },
+  {
+    quote: "Ich bin gekommen, damit sie das Leben haben und es in Fülle haben.",
+    source: "Johannes 10, 10",
+    thought: "Leben in Fülle ist kein fernes Versprechen. Es will heute durch dich strömen. Wo lässt du es zu?"
+  },
+  {
+    quote: "Lernt von den Lilien des Feldes, wie sie wachsen.",
+    source: "Matthäus 6, 28",
+    thought: "Sie sorgen nicht. Sie blühen. Heute darfst du wie eine Lilie sein — eine Stunde, einen Tag, ein Leben."
+  },
+  {
+    quote: "Eine fröhliche Seele tut wohl wie eine Arznei.",
+    source: "Sprichwörter 17, 22",
+    thought: "Deine Freude ist Medizin — für dich und für andere. Heute darfst du heilen, indem du dich freust."
+  },
+  {
+    quote: "Graues Haar ist eine prächtige Krone, auf dem Weg der Gerechtigkeit findet man sie.",
+    source: "Sprichwörter 16, 31",
+    thought: "Eine Krone, kein Mangel. Deine Jahre sind ein Schatz. Trage ihn aufrecht."
+  },
+  {
+    quote: "Er wird alle Tränen von ihren Augen abwischen.",
+    source: "Offenbarung 21, 4",
+    thought: "Alle. Auch die heimlichen. Auch die, die du selber nicht mehr weinen kannst. Er sieht sie. Er wird sie trocknen."
+  },
+  {
+    quote: "Wo zwei oder drei in meinem Namen versammelt sind, da bin ich mitten unter ihnen.",
+    source: "Matthäus 18, 20",
+    thought: "Wenn du heute mit jemandem über Gutes sprichst — er ist da. Wenn du jemanden anrufst — er ist da. Nichts ist nur menschliche Begegnung."
+  },
+  {
+    quote: "Lobe den Herrn, meine Seele, und vergiss nicht, was er dir Gutes getan hat.",
+    source: "Psalm 103, 2",
+    thought: "Vergiss nicht. Das ist ein Auftrag und ein Geschenk zugleich. Heute eine Erinnerung herausziehen — und danken."
+  }
+];
+
+function newDailyImpuls() {
+  // Wenn der Nutzer einen neuen Impuls zieht, zufaellig
+  const idx = Math.floor(Math.random() * dailyImpulse.length);
+  showImpuls(idx);
+}
+
+function showImpuls(idx) {
+  const item = dailyImpulse[idx];
+  document.getElementById('dailyQuote').textContent = '„' + item.quote + '"';
+  document.getElementById('dailySource').textContent = item.source;
+  document.getElementById('dailyThought').textContent = item.thought;
+}
+
+// Setze einen Tagesimpuls basierend auf dem Tag des Jahres (deterministisch)
+function setDailyImpulsByDate() {
+  const now = new Date();
+  const start = new Date(now.getFullYear(), 0, 0);
+  const diff = now - start;
+  const day = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const idx = day % dailyImpulse.length;
+  showImpuls(idx);
+
+  // Datum anzeigen
+  const wochentage = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'];
+  const monate = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  document.getElementById('dailyDate').textContent = wochentage[now.getDay()] + ', ' + now.getDate() + '. ' + monate[now.getMonth()] + ' ' + now.getFullYear();
+}
+setDailyImpulsByDate();
+
+// === QUELLEN-CARDS EXPANDIEREN ===
+document.querySelectorAll('.quelle-card').forEach(function(card) {
+  card.addEventListener('click', function() {
+    // Alle anderen zumachen
+    document.querySelectorAll('.quelle-card').forEach(function(c) {
+      if (c !== card) c.classList.remove('expanded');
+    });
+    card.classList.toggle('expanded');
+  });
+});
+
+// === APOTHEKE TABS ===
+document.querySelectorAll('.apotheke-tab').forEach(function(tab) {
+  tab.addEventListener('click', function() {
+    const target = tab.dataset.tab;
+    document.querySelectorAll('.apotheke-tab').forEach(function(t) { t.classList.remove('active'); });
+    document.querySelectorAll('.apotheke-panel').forEach(function(p) { p.classList.remove('active'); });
+    tab.classList.add('active');
+    document.getElementById('panel-' + target).classList.add('active');
+  });
+});
+
+// === DANKBARKEITS-UEBUNG (localStorage) ===
+function saveDank() {
+  const d1 = document.getElementById('d1').value.trim();
+  const d2 = document.getElementById('d2').value.trim();
+  const d3 = document.getElementById('d3').value.trim();
+  if (!d1 && !d2 && !d3) {
+    alert('Bitte mindestens ein Geschenk eintragen.');
+    return;
+  }
+  const today = new Date().toLocaleDateString('de-CH');
+  const entry = { date: today, items: [d1, d2, d3].filter(Boolean) };
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem('dankbar_eintraege') || '[]'); } catch (e) {}
+  saved.unshift(entry);
+  saved = saved.slice(0, 30); // letzte 30 Eintraege
+  localStorage.setItem('dankbar_eintraege', JSON.stringify(saved));
+  const box = document.getElementById('dankSaved');
+  box.style.display = 'block';
+  box.innerHTML = '<strong style="color: var(--accent);">Gespeichert.</strong> Dein Eintrag vom ' + today + ' ist sicher in deinem Gerät hinterlegt. Du kannst jederzeit zurückkommen.';
+}
+
+function showSaved() {
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem('dankbar_eintraege') || '[]'); } catch (e) {}
+  const box = document.getElementById('dankSaved');
+  box.style.display = 'block';
+  if (saved.length === 0) {
+    box.innerHTML = '<em>Noch keine Einträge. Beginne heute — drei kleine Geschenke.</em>';
+    return;
+  }
+  let html = '<strong style="color: var(--accent); font-family: var(--display); font-size: 18px;">Deine letzten Geschenke:</strong><div style="margin-top: 12px;">';
+  saved.slice(0, 7).forEach(function(e) {
+    html += '<div style="margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed var(--line);"><div style="font-family: var(--caps); font-size: 11px; letter-spacing: 0.15em; color: var(--accent); margin-bottom: 6px;">' + e.date + '</div>';
+    e.items.forEach(function(item) {
+      html += '<div style="padding-left: 14px; position: relative;"><span style="position:absolute;left:0;color:var(--accent-2);">•</span> ' + escapeHTML(item) + '</div>';
+    });
+    html += '</div>';
+  });
+  html += '</div>';
+  box.innerHTML = html;
+}
+
+function clearDank() {
+  document.getElementById('d1').value = '';
+  document.getElementById('d2').value = '';
+  document.getElementById('d3').value = '';
+  document.getElementById('dankSaved').style.display = 'none';
+}
+
+function escapeHTML(str) {
+  return str.replace(/[&<>"']/g, function(c) {
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+
+// === BIBEL-SUCHE ===
+document.getElementById('bibelSearch').addEventListener('input', function(e) {
+  const q = e.target.value.toLowerCase().trim();
+  document.querySelectorAll('.bibel-item').forEach(function(item) {
+    const stelle = item.querySelector('.stelle').textContent.toLowerCase();
+    const text = item.querySelector('.text').textContent.toLowerCase();
+    if (!q || stelle.includes(q) || text.includes(q)) {
+      item.style.display = '';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+});
+
+// === BACK TO TOP ===
+const totop = document.getElementById('toTop');
+window.addEventListener('scroll', function() {
+  if (window.scrollY > 600) totop.classList.add('visible');
+  else totop.classList.remove('visible');
+});
+totop.addEventListener('click', function() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// === NAVIGATION SCHLIESSEN BEI KLICK ===
+document.querySelectorAll('.navlinks a').forEach(function(a) {
+  a.addEventListener('click', function() {
+    document.getElementById('navlinks').classList.remove('open');
+  });
+});
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
